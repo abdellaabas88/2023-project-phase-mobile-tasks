@@ -55,7 +55,7 @@ class _CounterPageState extends State<CounterPage> {
               alignment: Alignment.center,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: Colors.blue,
+                color: const Color.fromARGB(255, 243, 96, 33),
               ),
               child: Text('$counter', style: TextStyle(fontSize: 70)),
             ),
