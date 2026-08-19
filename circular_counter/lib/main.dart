@@ -55,9 +55,9 @@ class _CounterPageState extends State<CounterPage> {
               alignment: Alignment.center,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: const Color.fromARGB(255, 243, 96, 33),
+                color: const Color.fromARGB(255, 4, 29, 169),
               ),
-              child: Text('$counter', style: TextStyle(fontSize: 70)),
+              child: Text('$counter', style: TextStyle(fontSize: 70,color: Colors.white)),
             ),
             SizedBox(height: 16),
             ElevatedButton(
