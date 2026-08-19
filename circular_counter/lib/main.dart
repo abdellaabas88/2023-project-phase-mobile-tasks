@@ -57,7 +57,10 @@ class _CounterPageState extends State<CounterPage> {
                 shape: BoxShape.circle,
                 color: const Color.fromARGB(255, 4, 29, 169),
               ),
-              child: Text('$counter', style: TextStyle(fontSize: 70,color: Colors.white)),
+              child: Text(
+                '$counter',
+                style: TextStyle(fontSize: 70, color: Colors.white),
+              ),
             ),
             SizedBox(height: 16),
             ElevatedButton(
